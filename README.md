@@ -137,7 +137,7 @@ Some months show stronger marketing performance, indicating seasonal campaign ef
 **Dashboard Preview**
 
 
-
+![Dashboard Preview](dashboard_preview.png)
 
 
 
@@ -179,4 +179,5 @@ Some months show stronger marketing performance, indicating seasonal campaign ef
 
 
 This project demonstrates how data analytics can help marketing teams understand campaign performance and optimize conversion strategies by identifying high-value channels, customer segments, and campaign patterns.
+
 
